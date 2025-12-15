@@ -1,0 +1,26 @@
+.section-title-center{
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ text-align: center;
+ color: #175E24;
+ margin-bottom: 20px;
+ font-size: 1.75rem;
+ border-bottom: 2px solid#7FC686;
+ padding-bottom: 5px;
+ 
+
+}
+
+.section-within-center{
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: smaller;
+    text-align: center;
+    color: #6AAB74;
+
+}
+
+.about-paragraph{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: smaller;
+    text-align: center;
+    
+}
