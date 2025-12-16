@@ -5,7 +5,7 @@ function Header() {
     <header  className="header-style">
         <div className="header-logo-container">
 
-        <span className="title1"> 🥗 Restaurante Popular Saudável</span>
+        <span className="title1"> 🍗 Gaúcho Churrascaria</span>
         </div>
 
 

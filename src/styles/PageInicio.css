@@ -1,12 +1,36 @@
 .inicio-container{
- background-color: #e4f7e5;
+ background-color: #fed080;
 text-align: center;
 height: 400px;
 font-family: Verdana, Geneva, Tahoma, sans-serif;
 font-size: x-large;
+position: relative;
+border-bottom: 4px solid lightcoral;
+
+}
+
+.section-center{
+position: relative;
+ top: 100px;
+ color: darkred;
+
 
 }
 
 .section-within-center{
-   
+position: relative;
+ top: 100px;
+
+}
+
+.section-button{
+    position: relative;
+    top: 120px;
+    color: white;
+    background-color: red;
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    font-size: medium;
+    border-style: none;
 }

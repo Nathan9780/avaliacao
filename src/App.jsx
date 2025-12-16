@@ -6,7 +6,8 @@ import PageVantagens from './component/PageVantagens'
 import PageCardapio from './component/PageCardapio'
 import PageSobre from './component/PageSobre'
 import Pagelocal from './component/Pagelocal'
-
+import PageContact from './component/PageContact'
+import Footer from './component/Footer'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -23,7 +24,12 @@ function App() {
     <PageCardapio />
     <PageSobre />
     <Pagelocal />
+    <PageContact />
     </main>
+
+    <footer>
+    <Footer />
+    </footer>
      </div>
 
   )
